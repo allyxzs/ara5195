@@ -1,0 +1,33 @@
+{
+ "n": 5195,
+ "name": "Game Accessibility Planner",
+ "function": "Local game accessibility planner with goals, tasks, deadlines and on-device reminders",
+ "palette": "#ffb86c",
+ "layout": "phone",
+ "port": 51950,
+ "defaults": [
+  38.0,
+  9.5,
+  1.0,
+  10.0
+ ],
+ "result": [
+  28.5,
+  2.85,
+  19.5,
+  25.0
+ ],
+ "inputs": [
+  "Planned accessible play setups",
+  "Already done",
+  "Done per week",
+  "Weeks in the plan"
+ ],
+ "outputs": [
+  "Still to do",
+  "Needed per week",
+  "Projected by the deadline",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"26\" r=\"8\" fill=\"#ffb86c\"/><path d=\"M60 38 v26 M34 50 h52 M60 64 l-14 30 M60 64 l16 26\" fill=\"none\" stroke=\"#ffb86c\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M24 100 q36 10 72 0\" fill=\"none\" stroke=\"#ffb86c\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+}
